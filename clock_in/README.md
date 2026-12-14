@@ -1,4 +1,4 @@
-# Clock In - 
+# Clock In - Try to get to get to work on time, avoiding obstacles in this maze.
 
 ## Controls
 | Key | Action |
